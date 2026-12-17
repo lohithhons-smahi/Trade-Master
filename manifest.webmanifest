@@ -1,0 +1,11 @@
+{
+  "name": "TRADE PRO – Intelligent Options Trading",
+  "short_name": "TRADE PRO",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "description": "TRADE PRO – Indian index options trading intelligence workspace",
+  "orientation": "any"
+}

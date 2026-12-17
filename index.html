@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="TRADE PRO — Intelligent Indian Index Options Trading Workspace">
+<link rel="manifest" href="manifest.webmanifest">
+<title>TRADE PRO | Options Intelligence</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+
+<aside class="sidebar">
+  <div class="brand">
+    <div class="brand-mark">TP</div>
+    <div>
+      <strong>TRADE PRO</strong>
+      <small>OPTIONS INTELLIGENCE</small>
+    </div>
+  </div>
+
+  <div class="nav-label">WORKSPACE</div>
+
+  <nav id="nav">
+    <button class="nav-item active" data-page="overview">▦ <span>Market Overview</span></button>
+    <button class="nav-item" data-page="intelligence">◈ <span>Market Intelligence</span></button>
+    <button class="nav-item" data-page="technical">⌁ <span>Technical Analysis</span></button>
+    <button class="nav-item" data-page="options">▤ <span>Options Intelligence</span></button>
+    <button class="nav-item" data-page="price">⌖ <span>Price Action</span></button>
+    <button class="nav-item" data-page="volume">▥ <span>Volume Analysis</span></button>
+    <button class="nav-item" data-page="volatility">◌ <span>Volatility</span></button>
+    <button class="nav-item" data-page="analyst">✧ <span>AI Analyst</span></button>
+    <button class="nav-item" data-page="scanner">⌕ <span>CE / PE Scanner</span></button>
+    <button class="nav-item" data-page="planner">☷ <span>Trade Planner</span></button>
+    <button class="nav-item" data-page="risk">盾 <span>Risk Manager</span></button>
+    <button class="nav-item" data-page="backtest">◫ <span>Backtesting</span></button>
+    <button class="nav-item" data-page="journal">▣ <span>Trade Journal</span></button>
+    <button class="nav-item" data-page="news">◉ <span>Market News</span></button>
+    <button class="nav-item" data-page="reports">▧ <span>Reports</span></button>
+  </nav>
+
+  <div class="sidebar-bottom">
+    <span class="status-dot"></span> Demo workspace
+    <small>FYERS connection not configured</small>
+  </div>
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+  <div>
+    <div class="eyebrow">INDIAN DERIVATIVES TERMINAL</div>
+    <h1 id="page-title">Market Overview</h1>
+  </div>
+
+  <div class="top-actions">
+    <span class="market-status"><i></i> Market data: DEMO</span>
+    <button class="icon-btn" id="theme-toggle" title="Toggle theme">◐</button>
+    <div class="avatar">TP</div>
+  </div>
+</header>
+
+<div class="notice">
+  <strong>Prototype mode</strong> — all displayed market values are placeholders.
+  No live prices, OI, PCR, or trading signals are being supplied.
+  FYERS integration is a separate next step.
+</div>
+
+<section id="page-content"></section>
+
+<footer>
+  TRADE PRO · Version 1.1
+  <span>Analytical workspace only · Manual order execution</span>
+</footer>
+
+</main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
